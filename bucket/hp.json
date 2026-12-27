@@ -1,16 +1,16 @@
 {
-  "version": "0.8.12",
+  "version": "0.9.1",
   "description": "Prettyping-style HTTP(S) latency monitor",
   "homepage": "https://github.com/colangelo/HittyPing",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/colangelo/HittyPing/releases/download/v0.8.12/hp-windows-amd64.exe#/hp.exe",
-      "hash": "4c97d88c2c55cb48c70b3dce77e79781cab9e41600b72190267681dadd14e9c9"
+      "url": "https://github.com/colangelo/HittyPing/releases/download/v0.9.1/hp-windows-amd64.exe#/hp.exe",
+      "hash": "c98d1a2cc0c9034d6563ad0f1af0a3cd12fdd3c738c97816dec5077be6b50a1f"
     },
     "arm64": {
-      "url": "https://github.com/colangelo/HittyPing/releases/download/v0.8.12/hp-windows-arm64.exe#/hp.exe",
-      "hash": "d9f441c639eaa73288befe09ded7c6771828068df96ef66de351ea6e99b3cf69"
+      "url": "https://github.com/colangelo/HittyPing/releases/download/v0.9.1/hp-windows-arm64.exe#/hp.exe",
+      "hash": "cd86cfa019490a62f9e30bd3955f60f2045a24ab753d10ba894a7ea47180680a"
     }
   },
   "bin": "hp.exe",
